@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ai Images</title>
+    <link rel="shortcut icon" href="images/Untitled_design_ (1).png" type="image/x-icon">
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+    <!-- css -->
+    <!-- Bootstrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"></script>
+    <!-- Bootstrap cdn -->
+    <!--font-awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!--font-awesome cdn -->
+</head>
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-sm navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img class="me-2" src="images/Untitled_design_ (1).png" width="40"><span class="text-logo">Ai Images</span></a>
+                <div class="ms-auto">
+                    <button class="btn-donate" id="loginBtn"><i class="fa-solid fa-user"></i> Sign up / Log in</button>
+                </div>
+        </div>
+    </nav>
+<!--  -->
+    <div class="login-popup" id="loginPopup">
+        <div class="popup-content">
+            <span class="close-btn" id="closePopup">&times;</span>
+            <img src="images/Untitled_design_ (1).png" style="width: 40px;" >
+            <h2>Welcome to Ai Images</h2>
+            <button class="social-login google">Continue with Google</button>
+            <button class="social-login facebook">Continue with Facebook</button>
+            <button class="social-login discord">Continue with Discord</button>
+            <form>
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <button type="submit" class="btn-continue">Continue</button>
+                <div class="form-group">
+                    <input type="checkbox" id="updates" name="updates" checked>
+                    <label for="updates">I want to receive updates about Ai Images</label>
+                </div>
+            </form>
+            <p>By proceeding, you agree to our <a href="#">Terms of use</a>.<br>Read our <a href="#">Privacy Policy</a>.</p>
+        </div>
+    </div>
+
+    <!-- background -->
+    <section class="wrapper">
+        <div id="stars"></div>
+        <div id="stars2"></div>
+        <div id="stars3"></div>
+        <div id="title">
+            <h1>AI Images Generator</h1>
+            <div class="generate-from">
+                <input type="text"class="prompt-input" id="search-input" placeholder="Search..." >
+                
+                <button class="btn-create" onclick="getImages()">
+                    <svg height="24" width="24" fill="#FFFFFF" viewBox="0 0 24 24" data-name="Layer 1" id="Layer_1" class="sparkle">
+                        <path
+                            d="M10,21.236,6.755,14.745.264,11.5,6.755,8.255,10,1.764l3.245,6.491L19.736,11.5l-6.491,3.245ZM18,21l1.5,3L21,21l3-1.5L21,18l-1.5-3L18,18l-3,1.5ZM19.333,4.667,20.5,7l1.167-2.333L24,3.5,21.667,2.333,20.5,0,19.333,2.333,17,3.5Z">
+                        </path>
+                    </svg>
+                
+                    <span class="text">create</span>
+                </button>
+            </div>
+        </div>
+    </section>
+<!--  -->
+        <div class="create">
+            
+        </div>
+<!--  -->
+    <div class="content">
+        <div class="left">
+            <video autoplay muted loop><source src="images/text-to-img.webm" type="video/mp4"></video>
+        </div>
+        <div class="right">
+            <h1>Text to Image</h1>
+            <p>Ignite your creative spark with Imagine AI Image Generator. Describe your vision with words, and watch the
+                powerful tool translate them into captivating artwork. Catalyze a flurry of ideas and conquer creative
+                roadblocks.</p>
+            <button href="#" class="button" style="--clr: #7808d0">
+                <span class="button__icon-wrapper">
+                    <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="button__icon-svg" width="10">
+                        <path
+                            d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z"
+                            fill="currentColor"></path>
+                    </svg>
+            
+                    <svg viewBox="0 0 14 15" fill="none" width="10" xmlns="http://www.w3.org/2000/svg"
+                        class="button__icon-svg button__icon-svg--copy">
+                        <path
+                            d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z"
+                            fill="currentColor"></path>
+                    </svg>
+                </span>
+                Generate Image
+            </button>
+        </div>
+    </div>
+<!--  -->
+
+
+
+
+
+<!-- footer -->
+<footer class="footer-wrapper">
+        <div id="footer-stars"></div>
+        <div id="footer-stars2"></div>
+        <div id="footer-stars3"></div>
+    <div class="footer-container">
+        <div class="footer-logo">
+            <a href="#"><img src="images/Untitled_design_ (1).png" alt="Logo"><span>Ai Images</span></a>
+        </div>
+        <div class="generate-from" style="margin-top: 100px;margin-right: 150px;">
+            <input type="text" class="prompt-input" id="search-input" placeholder="Search...">
+        
+            <button class="btn-create">
+                <svg height="24" width="24" fill="#FFFFFF" viewBox="0 0 24 24" data-name="Layer 1" id="Layer_1" class="sparkle">
+                    <path
+                        d="M10,21.236,6.755,14.745.264,11.5,6.755,8.255,10,1.764l3.245,6.491L19.736,11.5l-6.491,3.245ZM18,21l1.5,3L21,21l3-1.5L21,18l-1.5-3L18,18l-3,1.5ZM19.333,4.667,20.5,7l1.167-2.333L24,3.5,21.667,2.333,20.5,0,19.333,2.333,17,3.5Z">
+                    </path>
+                </svg>
+        
+                <span class="text">create</span>
+            </button>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2024 Ai Images.Dev Shafik Ahmed.</p>
+    </div>
+</footer>
+    <!-- js -->
+    <script src="main.js"></script>
+    <!-- js -->
+</body>
+</html>
+
+
+
+
+
+
+
+
